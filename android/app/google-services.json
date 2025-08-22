@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027941571360",
+    "project_id": "iqzone-eb19e",
+    "storage_bucket": "iqzone-eb19e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027941571360:android:6af94a6bedfadc4bd29545",
+        "android_client_info": {
+          "package_name": "com.example.iqzone_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1B86dlXgrYbTTOEW9yE1hWQMMGsi4a-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
